@@ -1,0 +1,90 @@
+.about {
+  padding: 120px 24px;
+  background: var(--white);
+}
+
+.about-content {
+  width: min(900px, 100%);
+  margin: 0 auto;
+}
+
+.about-label {
+  margin-bottom: 20px;
+
+  color: var(--indigo);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.about h2 {
+  max-width: 800px;
+  margin: 0 0 28px;
+
+  color: var(--heading);
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  line-height: 1.05;
+  letter-spacing: -0.05em;
+}
+
+.about h2 span {
+  color: var(--indigo);
+}
+
+.about-intro {
+  max-width: 720px;
+  margin: 0 0 20px;
+
+  color: var(--body);
+  font-size: 1.25rem;
+  line-height: 1.7;
+}
+
+.about-description {
+  max-width: 720px;
+  margin: 0;
+
+  color: var(--muted);
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+.about-highlight {
+  max-width: 720px;
+  margin-top: 48px;
+  padding: 28px 32px;
+
+  border-left: 4px solid var(--indigo);
+  border-radius: 0 12px 12px 0;
+
+  background: var(--mist);
+}
+
+.about-highlight span {
+  display: block;
+  margin-bottom: 8px;
+
+  color: var(--indigo);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.about-highlight p {
+  margin: 0;
+
+  color: var(--heading);
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+@media (max-width: 640px) {
+  .about {
+    padding: 80px 20px;
+  }
+
+  .about-highlight {
+    padding: 24px;
+  }
+}
